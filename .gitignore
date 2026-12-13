@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env*
+!.env.example
+.1claw/
+.claude/
+CLAUDE.md
+AGENTS.md
+next-env.d.ts
+*.tsbuildinfo
