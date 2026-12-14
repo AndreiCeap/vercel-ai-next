@@ -4,13 +4,15 @@ Output docs/demo.mp4
 Output docs/demo.gif
 Set Width 1280
 Set Height 720
-Set FontSize 18
+Set FontSize 20
+Set Theme "Dracula"
+Set WindowBar Colorful
 Set Padding 20
 Set TypingSpeed 25ms
 Set Shell bash
 
 Hide
-Type `export PS1='> ' CHAT_URL=http://localhost:3123/api/chat && clear` Enter
+Type `export PS1='andrei ~ ' CHAT_URL=http://localhost:3123/api/chat && clear` Enter
 Show
 
 Type "# vercel-ai-next: a Next.js chat. The model gets 1Claw MCP tools for ONE agent: read next-chat/** only." Enter
