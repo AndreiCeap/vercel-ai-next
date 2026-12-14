@@ -1,6 +1,6 @@
 # vercel-ai-next
 
-_A chat that knows exactly which folder it's allowed in, and politely refuses to go anywhere else._
+> **Threat:** a chat model with vault tools gets prompt-injected. **Result:** it sees masks for `next-chat/**` and a 403 for everything else.
 
 A Next.js chat (App Router, one page, `useChat` and one route handler) where a Gemini model, driven by the
 Vercel AI SDK, gets [1Claw](https://1claw.co) MCP tools for **one path-scoped agent**. The agent's policy is the
